@@ -1,0 +1,11 @@
+{
+  "name": "panel-limites",
+  "version": "0.1.0",
+  "description": "Panel con el uso restante del límite de 5 horas y del semanal",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "GR0U8"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/GR0U8/panel-limites"
+}

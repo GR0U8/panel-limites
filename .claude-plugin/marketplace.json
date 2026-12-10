@@ -1,0 +1,5 @@
+{
+  "name": "panel-limites",
+  "owner": { "name": "GR0U8" },
+  "plugins": [{ "name": "panel-limites", "source": "./" }]
+}
