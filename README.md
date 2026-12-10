@@ -2,6 +2,10 @@
 
 Un mod para Claude Code que muestra en un panel cuánto te queda de tus límites de uso de Claude: el **límite de 5 horas** (⏳) y el **límite semanal** (📅).
 
+![Panel con los anillos del límite de 5 horas y del semanal](docs/captura.png)
+
+*Vista de ejemplo, con valores de muestra.*
+
 En la app de escritorio los dibuja como anillos concéntricos, al estilo de los anillos de actividad: cada anillo está lleno con lo que te **queda**. Al lado verás el porcentaje libre y cuánto falta para que se reinicie cada límite. En la terminal se muestra solo el texto.
 
 - Se actualiza solo tras cada respuesta de Claude, y la cuenta atrás avanza cada minuto.
